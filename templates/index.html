@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HERNANI APPLIANCES</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hernani Appliances</h1>
+    <p>Modern living, smart choices</p>
+  </header>
+
+  <nav>
+    <div class="links">
+       <a href="/">Home</a>
+                <a href="/about" class="active-link">About</a>
+                <a href="/services">Services</a>
+                <a href="/contact">Contact</a>
+    </div>
+    <div class="auth">
+      <button onclick="showModal('loginModal')">Login</button>
+      <button onclick="showModal('signupModal')">Sign Up</button>
+    </div>
+  </nav>
+
+  <main id="product-list">
+  <!-- Original 5 products -->
+  <div class="product-card" onclick="addToCart('Refrigerator', 10999)">
+
+      <img src="../static/images/ref.jpg" height="225" width="225"/>
+      <h3>Refrigerator</h3>
+    <p>₱10,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Washing Machine', 8999)">
+
+      <img src="../static/images/wash.jpg" height="1475" width="1500"/>
+      <h3>Washing Machine</h3>
+    <p>₱8,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Smart TV', 12999)">
+
+      <img src="../static/images/smart.jpg" height="194" width="259"/>
+      <h3>Smart TV</h3>
+    <p>₱12,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Air Conditioner', 15999)">
+
+      <img src="../static/images/air.jpg" height="159" width="318"/>
+      <h3>Air Conditioner</h3>
+    <p>₱15,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Microwave Oven', 4999)">
+
+      <img src="../static/images/mic.jpg" height="250" width="250"/>
+      <h3>Microwave Oven</h3>
+    <p>₱4,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <!-- 10 NEW PRODUCTS -->
+  <div class="product-card" onclick="addToCart('Dishwasher', 13999)">
+
+      <img src="../static/images/dish.jpg" height="458" width="600"/>
+      <h3>Dishwasher</h3>
+    <p>₱13,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Electric Oven', 7999)">
+
+      <img src="../static/images/elec.jpg" height="1483" width="1500"/>
+      <h3>Electric Oven</h3>
+    <p>₱7,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Blender', 2499)">
+
+      <img src="../static/images/blend.jpg" height="1500" width="1471"/>
+      <h3>Blender</h3>
+    <p>₱2,499</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Coffee Maker', 3499)">
+
+      <img src="../static/images/coff.jpg" height="226" width="223"/>
+      <h3>Coffee Maker</h3>
+    <p>₱3,499</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Toaster', 999)">
+
+      <img src="../static/images/toas.jpg" height="1423" width="1500"/>
+      <h3>Toaster</h3>
+    <p>₱999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Ceiling Fan', 4999)">
+
+      <img src="../static/images/ceil.jpg" height="1500" width="1500"/>
+      <h3>Ceiling Fan</h3>
+    <p>₱4,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Water Purifier', 6999)">
+
+      <img src="../static/images/water.jpg" height="480" width="480"/>
+      <h3>Water Purifier</h3>
+    <p>₱6,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Rice Cooker', 1999)">
+
+      <img src="../static/images/rice.jpg" height="1173" width="1500"/>
+      <h3>Rice Cooker</h3>
+    <p>₱1,999</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Electric Kettle', 1299)">
+
+      <img src="../static/images/kettle.jpg" height="1500" width="1312"/>
+      <h3>Electric Kettle</h3>
+    <p>₱1,299</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card" onclick="addToCart('Air Fryer', 5499)">
+
+      <img src="../static/images/fry.jpg" height="1500" width="1168"/>
+      <h3>Air Fryer</h3>
+    <p>₱5,499</p>
+    <button>Add to Cart</button>
+  </div>
+      <div class="product-card" onclick="addToCart('Juicer', 2999)">
+
+          <img src="../static/images/juice.jpg" height="1241" width="1500"/>
+          <h3>Juicer</h3>
+  <p>₱2,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Food Processor', 6499)">
+
+    <img src="../static/images/food.jpg" height="1338" width="1419"/>
+    <h3>Food Processor</h3>
+  <p>₱6,499</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Hand Mixer', 1999)">
+
+    <img src="../static/images/mixer.jpg" height="1490" width="1468"/>
+    <h3>Hand Mixer</h3>
+  <p>₱1,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Vacuum Cleaner', 8999)">
+
+    <img src="../static/images/vac.jpg" height="1197" width="1500"/>
+    <h3>Vacuum Cleaner</h3>
+  <p>₱8,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Iron', 1499)">
+
+    <img src="../static/images/iron.jpg" height="1466" width="1500"/>
+    <h3>Iron</h3>
+  <p>₱1,499</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Steam Mop', 3999)">
+
+    <img src="../static/images/steam.jpg" height="225" width="225"/>
+    <h3>Steam Mop</h3>
+  <p>₱3,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Dehumidifier', 7999)">
+
+    <img src="../static/images/dehu.jpg" height="1500" width="1155"/>
+    <h3>Dehumidifier</h3>
+  <p>₱7,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Electric Grill', 5499)">
+
+    <img src="../static/images/grill.jpg" height="400" width="400"/>
+    <h3>Electric Grill</h3>
+  <p>₱5,499</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Water Dispenser', 6999)">
+
+    <img src="../static/images/dis.jpg" height="225" width="225"/>
+    <h3>Water Dispenser</h3>
+  <p>₱6,999</p>
+  <button>Add to Cart</button>
+</div>
+
+<div class="product-card" onclick="addToCart('Portable AC', 11999)">
+
+    <img src="../static/images/condi.jpg" height="1500" width="1128"/>
+    <h3>Portable AC</h3>
+  <p>₱11,999</p>
+  <button>Add to Cart</button>
+</div>
+</main>
+
+
+  <!-- Floating Cart Button -->
+  <button class="cart-toggle" onclick="toggleCart()">🛒</button>
+
+  <!-- Cart Panel -->
+  <aside id="cart-panel">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <div id="cart-total">Total: ₱0</div>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </aside>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h2>Login</h2>
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" id="loginUser">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="loginPass">
+      </div>
+      <div class="modal-actions">
+        <button onclick="hideModal('loginModal')">Close</button>
+        <button>Login</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <h2>Sign Up</h2>
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" id="signupUser">
+      </div>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" id="signupEmail">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="signupPass">
+      </div>
+      <div class="modal-actions">
+        <button onclick="hideModal('signupModal')">Close</button>
+        <button>Register</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // SIMPLE CART LOGIC
+    let cart = [];
+    function addToCart(name, price) {
+      const item = cart.find(i => i.name === name);
+      if (item) item.qty++;
+      else cart.push({name, price, qty: 1});
+      updateCart();
+    }
+    function updateCart() {
+      const list = document.getElementById('cart-items');
+      list.innerHTML = '';
+      let total = 0;
+      cart.forEach((item, i) => {
+        total += item.price * item.qty;
+        list.innerHTML += `
+          <li class="cart-item">
+            <span>${item.name} x${item.qty}</span>
+            <span>₱${(item.price * item.qty).toLocaleString()}</span>
+            <button class="remove-item" onclick="removeItem(${i})">&times;</button>
+          </li>`;
+      });
+      document.getElementById('cart-total').textContent = 'Total: ₱' + total.toLocaleString();
+    }
+    function removeItem(i) {
+      cart.splice(i, 1);
+      updateCart();
+    }
+    function toggleCart() {
+      document.getElementById('cart-panel').classList.toggle('active');
+    }
+    function checkout() {
+      if (cart.length === 0) {
+        alert('Your cart is empty!');
+        return;
+      }
+      alert('Thank you for your purchase!');
+      cart = [];
+      updateCart();
+      toggleCart();
+    }
+
+    // MODAL CONTROLS
+    function showModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
+    function hideModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

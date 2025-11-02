@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Hernani Appliances</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Hernani Appliances</h1>
+    <p>Modern living, smart choices</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="links">
+      <a href="/">Home</a>
+      <a href="/about" class="active-link">About</a>
+      <a href="/services">Services</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section">
+    <h2 class="section-title">Who We Are: Hernani Appliances 🏠</h2>
+
+    <div class="about-grid">
+      <div class="about-image">
+        <img src="{{ url_for('static', filename='image/appliance-store.jpg') }}" alt="Hernani Appliances Store">
+      </div>
+
+      <div class="about-content">
+        <h3>Our Story: Bringing Comfort and Innovation Home</h3>
+        <p>
+          Founded in 2015, <strong>Hernani Appliances</strong> started with a vision:
+          to make modern, high-quality living accessible to every Filipino home.
+          We provide <strong>trusted, energy-efficient appliances</strong> that
+          bring comfort, convenience, and style to your everyday life.
+        </p>
+        <p>
+          From refrigerators and washing machines to entertainment systems
+          and air conditioners — our products combine
+          <strong>technology, reliability, and affordability</strong>.
+        </p>
+      </div>
+    </div>
+
+    <div class="about-values">
+      <div class="value-item">
+        <div class="value-icon">✅</div>
+        <div class="value-content">
+          <h4>Quality You Can Trust</h4>
+          <p>Each appliance is built and tested to deliver long-lasting performance and reliability for your home.</p>
+        </div>
+      </div>
+
+      <div class="value-item">
+        <div class="value-icon">⚡</div>
+        <div class="value-content">
+          <h4>Efficiency & Innovation</h4>
+          <p>We bring modern technology to every appliance — smarter, cleaner, and energy-efficient solutions for today’s lifestyle.</p>
+        </div>
+      </div>
+
+      <div class="value-item">
+        <div class="value-icon">💬</div>
+        <div class="value-content">
+          <h4>Customer-Centered Service</h4>
+          <p>Our team provides friendly, reliable support — from your first purchase to after-sales service, we’re here for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN & SIGNUP MODALS -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h2>Login</h2>
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" id="loginUser">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="loginPass">
+      </div>
+      <div class="modal-actions">
+        <button onclick="hideModal('loginModal')">Close</button>
+        <button>Login</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <h2>Sign Up</h2>
+      <div class="input-group">
+        <label>Username</label>
+        <input type="text" id="signupUser">
+      </div>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" id="signupEmail">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="signupPass">
+      </div>
+      <div class="modal-actions">
+        <button onclick="hideModal('signupModal')">Close</button>
+        <button>Register</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
+    function hideModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
